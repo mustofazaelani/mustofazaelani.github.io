@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Portofolio Mustofa Zaelani, target General Affairs.">
+<meta property="og:title" content="Portofolio Mustofa Zaelani"><meta property="og:description" content="Mahasiswa Manajemen SDM · General Affairs">
+<style>:root{box-sizing:border-box}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Portofolio Mustofa Zaelani</title>
+<meta name="claude:search" content="Portofolio interaktif Mustofa Zaelani dalam bahasa Indonesia. Pengunjung memutar roda di sisi kanan untuk berpindah bagian: profil, kerja, organisasi, proyek, sertifikat, kontak. Tampilan gelap dengan aksen biru muda dan kuning.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* layout: panel isi di kiri, roda setengah lingkaran menempel di kanan */
+:root{color-scheme:dark;--bg:#0B1020;--card:#161F3D;--fg:#F2F4FA;--muted:#AAB4D0;--cyan:#22D3EE;--sun:#FBBF24}
+html,body{height:100%}
+body{background:var(--bg);color:var(--fg);font-family:Inter,system-ui,sans-serif;font-size:15px;line-height:1.55;overflow:hidden}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;margin:0;line-height:1.1}
+p{margin:0}
+main{height:100%;box-sizing:border-box;overflow-y:auto;padding:24px 128px 32px 16px}
+section{max-width:620px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+section.on>*{animation:in .45s ease-out both}
+section.on>*:nth-child(2){animation-delay:.08s}section.on>*:nth-child(3){animation-delay:.16s}section.on>*:nth-child(4){animation-delay:.24s}section.on>*:nth-child(5){animation-delay:.32s}
+@keyframes in{from{opacity:0;transform:translateX(-40px)}to{opacity:1;transform:none}}
+h1{font-size:clamp(34px,10vw,64px)}h1 span{color:var(--cyan)}
+h2{font-size:clamp(26px,7vw,44px)}
+h3{font-size:17px;color:var(--cyan)}
+.muted{color:var(--muted)}
+.card{background:var(--card);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.photo{position:relative;width:min(100%,250px);aspect-ratio:2/3;margin:0 auto}
+.photo::before{content:"";position:absolute;inset:20% 4% 0;background:linear-gradient(#7C8DB5,#3A4A78);border:4px solid var(--fg);border-radius:20px;box-shadow:12px 12px 0 var(--sun)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:drop-shadow(0 8px 14px #0009);border-radius:0 0 20px 20px}
+#dial{position:fixed;right:0;top:50%;width:118px;height:236px;margin-top:-118px;overflow:hidden;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+#disc{position:absolute;left:0;top:0;width:236px;height:236px;box-sizing:border-box;border-radius:50%;background:var(--card);border:4px solid var(--cyan)}
+#disc::before{content:"";position:absolute;inset:10px;border-radius:50%;border:2px dashed #46567F;transform:rotate(var(--r,0deg))}
+#dial button{position:absolute;left:118px;top:118px;width:84px;margin:-15px 0 0 -42px;height:30px;padding:0;border:0;border-radius:15px;background:none;color:var(--fg);font:600 12px Inter,sans-serif;cursor:pointer}
+#dial button.sel{background:var(--sun);color:var(--bg)}
+.step{position:fixed;right:20px;width:52px;height:52px;border-radius:50%;border:3px solid var(--sun);background:var(--card);color:var(--fg);font-size:22px;cursor:pointer;top:50%}
+#up{margin-top:-180px}#down{margin-top:128px}
+[hidden]{display:none!important}
+.rap{margin-top:18px;transition:opacity .5s,transform .5s}.rap.bye{opacity:0;transform:translateY(40px)}
+.rg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:8px}
+.rg figure{margin:0;animation:pop .8s cubic-bezier(.3,1.5,.5,1) both;animation-delay:calc(1.2s + var(--i)*.35s)}
+.rg img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:8px;border:2px solid var(--fg);box-sizing:border-box;cursor:zoom-in}
+.rg figcaption{font-size:11px;line-height:1.35;color:var(--fg);margin-top:4px;text-shadow:0 1px 3px #000}
+@keyframes pop{from{opacity:0;transform:translateY(-90px) scale(.2) rotate(-8deg)}to{opacity:1;transform:none}}
+@media (orientation:landscape) and (max-height:500px){.rg{grid-template-columns:repeat(5,minmax(0,1fr))}}
+#zoom{position:fixed;inset:0;z-index:40;background:#000e;display:flex;align-items:center;justify-content:center;padding:12px;cursor:zoom-out;touch-action:pinch-zoom}
+#zoom img{max-width:100%;max-height:100%}
+#zback{position:absolute;top:calc(12px + env(safe-area-inset-top,0px));right:max(16px,env(safe-area-inset-right,0px));border:2px solid var(--cyan);border-radius:24px;padding:8px 16px;background:var(--card);color:var(--fg);font:600 14px Inter,sans-serif;cursor:pointer}
+#page:not([hidden])~#zoom{padding-top:64px}
+#page[hidden]~#zoom #zback{display:none}
+.edi{margin-bottom:16px;animation:up .6s ease-out both}
+.schs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
+.sch{display:flex;align-items:center;gap:10px;min-width:0;border:2px solid var(--cyan);border-radius:18px;background:var(--card);color:var(--fg);padding:10px;font:600 13px/1.35 Inter,sans-serif;text-align:left;box-shadow:0 5px 0 #0E7490;cursor:pointer;animation:fromL .9s cubic-bezier(.2,1,.3,1) .5s both}
+.sch:nth-child(2){animation-name:fromR}
+.sch img{width:52px;height:52px;flex:none;border-radius:12px}
+.sch span{min-width:0}
+.sch.sel{background:var(--sun);border-color:var(--sun);color:var(--bg);box-shadow:0 5px 0 #B45309}
+.edp{gap:10px;transition:transform .45s ease-in,opacity .45s}
+.edp[data-s="smk"]{animation:fromL .7s cubic-bezier(.2,1,.3,1) both}
+.edp[data-s="uni"]{animation:fromR .7s cubic-bezier(.2,1,.3,1) both}
+.edp.out{animation:none}
+.edp[data-s="smk"].out{transform:translateX(-110%);opacity:0}
+.edp[data-s="uni"].out{transform:translateX(110%);opacity:0}
+@media (max-width:420px){.sch{flex-direction:column;text-align:center}}
+.mk{display:flex;gap:14px;align-items:flex-end;margin-bottom:14px}
+.mk img{border-radius:18px;border:3px solid var(--fg);box-sizing:border-box;width:46%;max-width:230px;flex:none;animation:fromR .8s cubic-bezier(.2,1,.3,1) both}
+.mkt{flex:1;min-width:0;align-self:center;display:flex;flex-direction:column;gap:8px;animation:fromL .8s cubic-bezier(.2,1,.3,1) .7s both}
+.mkt h3{font-size:22px;color:var(--sun)}
+.mkd{gap:10px;animation:fromL .8s cubic-bezier(.2,1,.3,1) 1.4s both}
+@keyframes fromL{from{opacity:0;transform:translateX(-110%)}to{opacity:1;transform:none}}
+@media (orientation:landscape) and (max-height:500px){.mk img{width:auto;height:170px}}
+.sl,.sr{opacity:0;transform:translateX(-110%);transition:transform .9s cubic-bezier(.2,1,.3,1),opacity .6s}
+.sr{transform:translateX(110%);transition-delay:.45s}
+.sl.in,.sr.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.sl,.sr{opacity:1;transform:none}}
+.about{display:flex;gap:14px;align-items:center}
+.abt{flex:1;min-width:0;animation:in .6s ease-out both;transition:transform .6s ease-in,opacity .6s}
+.about img{width:48%;max-width:240px;flex:none;animation:fromR .6s ease-out both;transition:transform .6s ease-in,opacity .6s}
+@keyframes fromR{from{opacity:0;transform:translateX(100%)}to{opacity:1;transform:none}}
+.about.go>*{animation:none}
+.about.go .abt{transform:translateX(-130%);opacity:0}
+.about.go img{transform:translateX(130%);opacity:0}
+@media (orientation:landscape) and (max-height:500px){.about img{width:auto;height:150px}}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
+.tabs .opt.sel{background:var(--sun);border-color:var(--sun);color:var(--bg);box-shadow:0 5px 0 #B45309}
+.zz{display:flex;gap:14px;align-items:center;margin-bottom:18px;animation:up .5s ease-out}
+.zz:nth-of-type(even){flex-direction:row-reverse}
+.zz img{width:42%;flex:none;aspect-ratio:4/3;object-fit:cover;border-radius:14px;border:3px solid var(--fg);box-sizing:border-box}
+.zz>div{flex:1;min-width:0}
+.opt{display:flex;justify-content:space-between;align-items:center;border:2px solid var(--cyan);border-radius:30px;background:var(--card);color:var(--fg);padding:12px 20px;font:600 15px Inter,sans-serif;box-shadow:0 5px 0 #0E7490;cursor:pointer;text-align:left}
+#page{position:fixed;inset:0;z-index:25;background:var(--bg);overflow:hidden auto;padding:16px 20px 32px}
+.ph{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
+#pback{border:2px solid var(--cyan);border-radius:24px;padding:8px 16px;background:var(--card);color:var(--fg);font:600 14px Inter,sans-serif;cursor:pointer}
+#pbody{max-width:900px;margin:0 auto;animation:up .5s ease-out}
+.cols{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+@media (min-width:600px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cols>div>h3{margin-bottom:8px;color:var(--sun)}
+h4{margin:0;font:700 17px 'Space Grotesk',sans-serif;color:var(--cyan)}
+.cap{font-size:12px}
+dl{margin:0}dt{color:var(--muted);font-size:12px;margin-top:8px}dd{margin:0}
+button:focus-visible{outline:3px solid var(--fg)}
+#intro{position:fixed;inset:0;z-index:20;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:14px;text-align:center;padding:24px;overflow:hidden auto;transition:transform .7s cubic-bezier(.7,0,.2,1)}
+#intro.out{transform:translateY(-105%);visibility:hidden;transition:transform .7s cubic-bezier(.7,0,.2,1),visibility 0s .7s}
+#intro>*:not(i){position:relative;animation:up .6s ease-out both}
+#intro>h2{animation-delay:.2s}#intro>p.lead{animation-delay:.4s;max-width:32ch}#intro>button{animation-delay:.6s}
+#intro i{position:absolute;border-radius:50%;animation:float 5s ease-in-out infinite alternate}
+#intro i:nth-of-type(1){width:220px;height:220px;border:4px solid var(--cyan);top:-60px;right:-70px}
+#intro i:nth-of-type(2){width:150px;height:150px;background:var(--sun);bottom:-55px;left:-45px;animation-delay:1s}
+#go{border:0;border-radius:40px;padding:14px 34px;background:var(--sun);color:var(--bg);font:600 16px Inter,sans-serif;box-shadow:0 6px 0 #B45309;cursor:pointer}
+#back{align-self:flex-start;border:2px solid var(--cyan);border-radius:24px;padding:8px 18px;background:var(--card);color:var(--fg);font:600 14px Inter,sans-serif;cursor:pointer}
+#ball{position:fixed;left:0;top:0;width:60px;height:60px;border-radius:50%;background:var(--sun);z-index:30;visibility:hidden}
+#intro.wait>*{opacity:0;animation:none!important}
+#intro.reveal>*:not(i){animation-name:slide;animation-duration:.8s}
+@keyframes slide{from{opacity:0;transform:translateX(-100vw)}to{opacity:1;transform:none}}
+#intro i#snake{inset:0;width:100%;height:100%;border:0;border-radius:0;animation:none;pointer-events:none}
+#snake svg{width:100%;height:100%;display:block;fill:none;stroke:var(--cyan);stroke-linecap:round;stroke-linejoin:round}
+#intro>figure.campus{margin:6px 0 0;width:min(100%,300px);animation:none!important;opacity:0;transform:translateY(30px) scale(.4);transition:opacity .5s,transform .6s cubic-bezier(.3,1.6,.5,1)}
+#intro>figure.campus.show{opacity:1;transform:none}
+.campus figcaption{margin-top:12px}@media (prefers-reduced-motion:reduce){.shots img:first-child{opacity:1}}.campus figcaption{font-size:13px;color:var(--muted)}
+#intro::before{content:"";position:absolute;left:0;right:0;bottom:0;height:52%;background:url(kampus1.jpg) center bottom/max(130%,520px) auto no-repeat;opacity:.55;filter:saturate(.8);-webkit-mask-image:linear-gradient(transparent 12%,#000 55%);mask-image:linear-gradient(transparent 12%,#000 55%);pointer-events:none;transform-origin:50% 100%;animation:far 14s ease-in-out infinite alternate}
+@keyframes far{to{transform:scale(1.08)}}
+#intro{justify-content:flex-start;padding-top:208px}
+#intro i#me{position:absolute;top:6px;right:4px;width:132px;height:198px;border-radius:0;overflow:visible;animation:none;opacity:0;transform-origin:80% 20%;transform:perspective(500px) rotateY(-55deg) scale(.15);transition:opacity .35s,transform .9s cubic-bezier(.3,1.5,.5,1)}
+#intro i#me.show{opacity:1;transform:perspective(500px) rotateY(0deg) scale(1)}
+#me img{display:block;width:100%;height:100%;filter:drop-shadow(-10px 12px 10px #000b);-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
+#intro i#moto{position:absolute;top:52px;left:18px;width:calc(100% - 166px);max-width:280px;border-radius:0;animation:none;text-align:left;font:400 14px/1.6 Inter,system-ui,sans-serif;font-style:normal;color:#fff}
+#moto.typing::after{content:'|';margin-left:1px}
+.photo{perspective:700px;clip-path:inset(-30% -20% -16px -20%)}
+section.on .photo img{transform-origin:50% 100%;animation:rise 1.3s cubic-bezier(.2,1.25,.35,1) .35s both}
+@keyframes rise{from{opacity:0;transform:translateY(105%) rotateX(55deg) scale(.7)}30%{opacity:1}to{opacity:1;transform:translateY(0) rotateX(0) scale(1)}}
+.photo{width:min(100%,210px);margin-top:30px}
+#main h3#nm{font-size:clamp(26px,7.6vw,40px);color:var(--sun);text-align:center;margin-top:16px;animation:none;opacity:0;transform:scale(.3);transition:opacity .3s,transform .5s cubic-bezier(.3,1.7,.5,1)}
+#main h3#nm.show{opacity:1;transform:none}
+#tail{position:fixed;inset:0;width:100%;height:100%;z-index:15;pointer-events:none;fill:none;stroke:var(--sun);stroke-linecap:round;stroke-linejoin:round;transition:opacity .4s}
+section[data-n="Beranda"]::before{content:"";position:fixed;z-index:-1;left:0;right:0;top:0;height:260px;background:url(kampus1.jpg) center -45px/max(130%,520px) auto no-repeat;opacity:.55;filter:blur(1.2px) saturate(.75);-webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent);pointer-events:none;transform-origin:50% 0;animation:far 14s ease-in-out infinite alternate}
+section.blank>*{opacity:0!important;animation:none!important}
+#vine{position:fixed;inset:0;width:100%;height:100%;z-index:14;pointer-events:none;fill:none;stroke:var(--cyan);stroke-linecap:round;stroke-linejoin:round}
+#ava{position:fixed;z-index:13;top:16px;right:10px;width:112px;height:112px;border-radius:50%;overflow:hidden;background:var(--card);pointer-events:none;clip-path:circle(0% at 50% 50%);transition:clip-path .6s cubic-bezier(.3,1.4,.5,1)}
+#ava.show{clip-path:circle(50% at 50% 50%)}
+#ava img{display:block;width:100%}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:14px}
+.shots img{min-width:0;width:100%;height:90px;object-fit:cover;border-radius:10px;cursor:zoom-in}
+.shots img.big{grid-column:1/-1;height:auto;cursor:zoom-out}
+@keyframes up{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes float{to{transform:translate(0,24px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (orientation:landscape) and (max-height:500px){
+main{padding:14px 132px 14px 20px}
+section{max-width:none;margin:0;gap:10px}
+section[data-n="Beranda"]:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr) 170px;grid-auto-rows:min-content;column-gap:14px;row-gap:8px;min-height:100%}
+section[data-n="Beranda"]>*{grid-column:1;justify-self:start}
+#mhs{margin-right:0!important;font-size:14px}
+section[data-n="Beranda"]>.photo{grid-column:2;grid-row:1/-1;align-self:end;justify-self:center;width:170px;margin:0}
+#main h3#nm{font-size:26px;margin-top:2px;text-align:left}
+section[data-n="Beranda"]>p:last-child{text-align:left!important;margin-top:-6px!important}
+section[data-n="Beranda"]::before{height:100%;background-position:center}
+section[data-n="Tentang"]:not([hidden]){display:grid;grid-template-columns:1fr 1fr;align-content:start;column-gap:12px}
+section[data-n="Tentang"]>h2,section[data-n="Tentang"]>p{grid-column:1/-1;margin-right:92px}
+h2{font-size:26px}
+#ava{top:10px;right:126px;width:80px;height:80px}
+.shots img{height:110px}
+#intro{align-items:flex-start;justify-content:flex-start;text-align:left;padding:62px 180px 12px 24px;gap:8px}
+#intro>h2{font-size:24px}
+#intro>p.lead{font-size:13px;max-width:44ch}
+#go{padding:9px 26px;font-size:14px}
+#intro i#me{width:150px;height:225px;right:10px}
+#intro i#moto{top:12px;left:24px;width:calc(100% - 210px);max-width:440px;font-size:13px}
+}
+section:not([data-n="Beranda"])::before{content:"";position:fixed;z-index:-1;left:0;right:0;bottom:0;height:52%;background:url(kampus1.jpg) center bottom/max(130%,520px) auto no-repeat;opacity:.55;filter:saturate(.8);-webkit-mask-image:linear-gradient(transparent 12%,#000 55%);mask-image:linear-gradient(transparent 12%,#000 55%);pointer-events:none;transform-origin:50% 100%;animation:far 14s ease-in-out infinite alternate}
+@media (orientation:landscape) and (max-height:500px){section:not([data-n="Beranda"])::before{height:75%}}
+#page::before{content:"";position:fixed;z-index:-1;left:0;right:0;bottom:0;height:52%;background:url(kampus1.jpg) center bottom/max(130%,520px) auto no-repeat;opacity:.55;filter:saturate(.8);-webkit-mask-image:linear-gradient(transparent 12%,#000 55%);mask-image:linear-gradient(transparent 12%,#000 55%);pointer-events:none;transform-origin:50% 100%;animation:far 14s ease-in-out infinite alternate}
+@media (orientation:landscape) and (max-height:500px){#page::before{height:75%}}
+.jobs,.path{display:grid;gap:26px}
+.badge{position:relative;margin-top:14px;background:var(--card);border-radius:18px;padding:0 14px 14px;transform-origin:50% -26px;animation:swing 1.6s ease-out var(--d) both}
+.badge::before{content:"";position:absolute;left:50%;top:-26px;width:8px;height:30px;margin-left:-4px;background:var(--cyan);border-radius:4px}
+.badge header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px;margin:0 -14px 10px;padding:14px 14px 8px;border-radius:18px 18px 0 0;background:var(--sun);color:var(--bg);font-size:12px}
+.badge p{margin-top:6px;font-size:13px}
+.badge .big{font:700 46px 'Space Grotesk',sans-serif;color:var(--sun);line-height:1.1;font-variant-numeric:tabular-nums}
+.stamp{display:inline-block;margin-top:12px;padding:5px 10px;border:3px double var(--cyan);border-radius:8px;color:var(--cyan);font-weight:700;letter-spacing:.1em;font-size:13px;transform:rotate(-8deg);animation:stamp .5s cubic-bezier(.3,1.6,.5,1) 1.3s both}
+.flow{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:16px}
+.flow li{position:relative;border:2px solid var(--cyan);border-radius:20px;padding:6px 10px;text-align:center;font-size:12px;font-weight:600;animation:popin .5s cubic-bezier(.3,1.6,.5,1) both;animation-delay:1.2s}
+.flow li:nth-child(2){animation-delay:1.6s}.flow li:nth-child(3){animation-delay:2s}
+.flow li+li::before{content:"";position:absolute;left:50%;top:-15px;width:8px;height:8px;margin-left:-6px;border:solid var(--sun);border-width:0 3px 3px 0;transform:rotate(45deg)}
+.path{list-style:none;margin:0;padding:0;position:relative;gap:14px}
+.path::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:3px;background:linear-gradient(var(--sun),var(--cyan));transform-origin:top;animation:grow 2s ease-out both}
+.path li{position:relative;padding-left:28px;animation:fly .7s cubic-bezier(.2,1.3,.4,1) both;animation-delay:calc(.3s + var(--i)*.45s)}
+.path li::before{content:"";position:absolute;left:0;top:18px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:3px solid var(--sun)}
+.tk{background:var(--card);border-radius:4px 18px 18px 18px;padding:12px;border-top:3px solid var(--cyan)}
+.tk h3{color:var(--fg);font-size:15px}.tk p{font-size:12px;margin-top:4px}
+.tk .tag{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px;margin:0 0 6px;color:var(--sun);font-weight:600}
+.folder{position:relative;margin-top:28px;background:var(--card);border-radius:0 18px 18px 18px;padding:14px;animation:flip .9s cubic-bezier(.2,1.2,.4,1) var(--d) both;transform-origin:top}
+.folder .tab{position:absolute;left:0;bottom:100%;background:var(--card);color:var(--sun);font-size:12px;font-weight:600;padding:5px 14px;border-radius:12px 12px 0 0}
+.folder p{font-size:13px;margin-top:6px}
+.pola{display:flex;justify-content:center;padding:18px 0 8px}
+.pola img{width:38%;aspect-ratio:3/4;object-fit:cover;background:var(--fg);border:4px solid var(--fg);border-bottom-width:14px;box-sizing:border-box;border-radius:4px;box-shadow:0 6px 14px #0008;cursor:zoom-in;animation:fan .8s cubic-bezier(.3,1.5,.5,1) .9s both}
+.pola img:nth-child(1){--r:-9deg;--x:80%;transform:rotate(-9deg);margin-right:-6%}
+.pola img:nth-child(2){--r:2deg;--x:0%;transform:rotate(2deg);z-index:1}
+.pola img:nth-child(3){--r:10deg;--x:-80%;transform:rotate(10deg);margin-left:-6%}
+.pilar{display:flex;align-items:flex-end;gap:8px;height:64px;margin-top:12px;border-bottom:3px solid var(--fg);padding:0 6px}
+.pilar i{flex:1;height:100%;background:var(--cyan);border-radius:6px 6px 0 0;transform-origin:bottom;animation:growb .6s cubic-bezier(.3,1.5,.5,1) both;animation-delay:1s}
+.pilar i:nth-child(2){animation-delay:1.15s}.pilar i:nth-child(3){animation-delay:1.3s;background:var(--sun)}.pilar i:nth-child(4){animation-delay:1.45s}.pilar i:nth-child(5){animation-delay:1.6s}
+@keyframes swing{0%{opacity:0;transform:translateY(-120px) rotate(14deg)}25%{opacity:1;transform:rotate(-9deg)}45%{transform:rotate(6deg)}65%{transform:rotate(-3deg)}82%{transform:rotate(1.5deg)}100%{opacity:1;transform:none}}
+@keyframes stamp{from{opacity:0;transform:scale(3) rotate(-25deg)}to{opacity:1;transform:rotate(-8deg)}}
+@keyframes popin{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}
+@keyframes grow{from{transform:scaleY(0)}to{transform:none}}
+@keyframes growb{from{transform:scaleY(0)}to{transform:none}}
+@keyframes fly{from{opacity:0;transform:translateX(-90px) rotate(-12deg)}to{opacity:1;transform:none}}
+@keyframes flip{from{opacity:0;transform:perspective(600px) rotateX(-80deg)}to{opacity:1;transform:none}}
+@keyframes fan{from{transform:translateX(var(--x)) rotate(0)}to{transform:rotate(var(--r))}}
+@media (orientation:landscape) and (max-height:500px){.jobs,.path{grid-template-columns:1fr 1fr;align-items:start}section[data-n="Proyek"]:not([hidden]){display:grid;grid-template-columns:1fr 1fr;align-items:start}section[data-n="Proyek"]>h2{grid-column:1/-1}.path::before{display:none}}
+.struk{margin-top:14px;background:var(--fg);color:var(--bg);padding:16px 14px 22px;font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;-webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - 8px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/16px 8px repeat-x;mask:linear-gradient(#000 0 0) top/100% calc(100% - 8px) no-repeat,conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/16px 8px repeat-x;animation:print 1.6s steps(14) .1s both}
+.struk h3{color:var(--bg);font-size:28px;text-align:center;margin:6px 0 0}
+.struk .rs,.struk .thx,.struk .when{text-align:center}.struk .rs{font-weight:700}.struk .when{font-size:11px}
+.struk ul{list-style:none;margin:10px 0;padding:8px 0;border-block:2px dashed var(--bg)}
+.struk li{display:flex;justify-content:space-between;gap:8px;padding:3px 0;animation:in .4s ease-out both;animation-delay:1.5s}.struk li:nth-child(2){animation-delay:1.8s}.struk li:nth-child(3){animation-delay:2.1s}
+.struk .thx{font-size:11px;letter-spacing:.15em}
+@keyframes print{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
+.ged{display:block;width:100%;height:110px;object-fit:cover;border-radius:10px;margin:8px 0 2px;cursor:zoom-in;animation:reveal 1s ease-out .9s both}
+@keyframes reveal{from{opacity:0;transform:scale(1.25);clip-path:circle(0% at 50% 50%)}to{opacity:1;transform:none;clip-path:circle(75% at 50% 50%)}}
+.pubs{display:grid;gap:14px;overflow:hidden;padding:6px 2px}
+.koran{background:var(--fg);color:var(--bg);border-radius:6px;padding:10px 12px 14px;border-left:6px solid var(--sun)}
+.koran .mast{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px;margin:0 0 6px;padding-bottom:4px;border-bottom:3px double var(--bg);font-size:11px;font-weight:600}
+.koran h4{color:var(--bg);font:700 15px/1.35 Georgia,'Times New Roman',serif}
+.pubs .sl.in{transform:rotate(-1.2deg)}.pubs .sr.in{transform:rotate(1.2deg)}.pubs .sr{transition-delay:0s}
+@media (orientation:landscape) and (max-height:500px){section[data-n="Proyek"]>.pubs{grid-column:1/-1;grid-template-columns:1fr 1fr}.pubs>h3,.pubs>p{grid-column:1/-1}}
+.crts{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px 9% 10px;scrollbar-width:none;min-width:0;perspective:700px}
+.crts::-webkit-scrollbar{display:none}
+.crt{position:relative;flex:0 0 100%;min-width:0;margin:0;scroll-snap-align:center;transform:rotateY(calc(var(--p,0)*-38deg)) scale(calc(1 - var(--a,0)*.14));transition:transform .15s}
+.frame{padding:8px;border-radius:8px;background:linear-gradient(135deg,#FDE68A,#B45309 45%,#FBBF24 70%,#92400E);box-shadow:0 14px 24px #000a;overflow:hidden;position:relative}
+.frame::after{content:"";position:absolute;top:0;bottom:0;width:36%;left:-60%;background:linear-gradient(100deg,#fff0,#fff9,#fff0);animation:shine 3.2s ease-in-out 1s infinite;pointer-events:none}
+@keyframes shine{0%{left:-60%}45%,100%{left:130%}}
+.crt img{display:block;width:100%;height:178px;object-fit:contain;background:#fff;border-radius:3px;cursor:zoom-in}
+.crt figcaption{margin-top:18px;background:var(--card);border-radius:14px;padding:10px;text-align:center;font-size:13px}.crt figcaption span{color:var(--muted);font-size:12px}
+.medal{position:absolute;z-index:2;top:-24px;right:-8px;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--sun);color:var(--bg);border:3px dashed var(--bg);outline:3px solid var(--sun);font-size:9px;animation:stampm .7s cubic-bezier(.3,1.6,.5,1) .5s both}
+@keyframes stampm{from{opacity:0;transform:scale(3) rotate(-120deg)}to{opacity:1;transform:rotate(10deg)}}
+.medal{transform:rotate(10deg)}
+.dnav{display:flex;justify-content:center;align-items:center;gap:14px;font-weight:600}
+.dnav button{width:42px;height:42px;border-radius:50%;border:2px solid var(--cyan);background:var(--card);color:var(--fg);font-size:18px;cursor:pointer}
+.pts{align-items:center;text-align:center;gap:12px}.pts>img{width:80%;max-width:150px;border-radius:14px;background:linear-gradient(#7C8DB5,#3A4A78)}
+.ring{--v:0;width:128px;height:128px;flex:none;border-radius:50%;display:grid;place-items:center;background:radial-gradient(closest-side,var(--card) 76%,#0000 78%),conic-gradient(var(--sun) calc(var(--v)*1%),#46567F 0)}
+.ring p{text-align:center;line-height:1}.ring b{display:block;font:700 36px 'Space Grotesk',sans-serif;color:var(--sun)}.ring span{font-size:12px;color:var(--muted)}
+.pts .info{width:100%;min-width:0;text-align:left;font-size:13px}.info p{display:flex;justify-content:space-between;gap:6px;margin-top:8px}
+.info i{display:block;height:8px;border-radius:4px;background:var(--cyan);width:var(--w);margin-top:4px;transform-origin:left;animation:growx 1.4s ease-out .6s both}
+@keyframes growx{from{transform:scaleX(0)}to{transform:none}}
+.info p.muted{font-size:11px}
+@media (orientation:landscape) and (max-height:500px){.crts{padding-inline:20%}.crt{flex-basis:100%}.pts{flex-direction:row}.pts>img{width:110px}}
+.env{position:relative;margin-top:64px;padding:0 10px 44px;background:#B45309;border-radius:6px 6px 16px 16px}
+.flap{position:absolute;left:0;right:0;bottom:100%;height:56px;background:#92400E;clip-path:polygon(0 100%,50% 0,100% 100%);transform-origin:bottom;animation:openf .7s ease-out .3s both}
+.letter{position:relative;top:-28px;background:var(--fg);color:var(--bg);border-radius:12px;padding:14px 10px;text-align:center;box-shadow:0 -4px 16px #0006;animation:letter 1s cubic-bezier(.2,1.3,.4,1) .9s both}
+.letter img{width:76px;height:76px;border-radius:50%;background:var(--card);border:3px solid var(--sun)}
+.letter h3{color:var(--bg);margin:6px 0}.letter .muted{color:#46567F;font-size:11px}
+#eml{font-weight:600;font-size:13px;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}
+#cpy{margin-top:10px;border:0;border-radius:24px;padding:9px 20px;background:var(--sun);color:var(--bg);font:600 14px Inter,sans-serif;box-shadow:0 5px 0 #B45309;cursor:pointer}
+.pocket{position:absolute;left:0;right:0;bottom:0;height:44px;background:var(--sun);border-radius:0 0 16px 16px;clip-path:polygon(0 0,50% 60%,100% 0,100% 100%,0 100%)}
+@keyframes openf{from{transform:scaleY(-.8)}to{transform:none}}
+@keyframes letter{from{opacity:0;transform:translateY(130px) scale(.8)}to{opacity:1;transform:none}}
+.tostart{align-self:flex-start;justify-self:start;grid-column:1/-1;border:2px solid var(--cyan);border-radius:24px;padding:9px 18px;background:var(--card);color:var(--fg);font:600 14px Inter,sans-serif;cursor:pointer;margin-top:8px}
+.crew{display:flex;justify-content:center;align-items:flex-end;gap:8px;margin-top:12px}
+.crew i,.crew b{width:32px;height:40px;position:relative;animation:popin .5s cubic-bezier(.3,1.6,.5,1) both}
+.crew i::before{content:"";position:absolute;left:8px;top:0;width:16px;height:16px;border-radius:50%;background:var(--cyan)}
+.crew i::after{content:"";position:absolute;left:0;right:0;bottom:0;height:21px;border-radius:16px 16px 4px 4px;background:var(--cyan)}
+.crew b{display:grid;place-items:center;height:32px;border-radius:50%;border:2px dashed var(--sun);color:var(--sun);font-size:20px;animation-delay:.8s}
+.crew i:nth-child(2){animation-delay:.2s}.crew i:nth-child(3){animation-delay:.4s}.crew i:nth-child(4){animation-delay:.6s}
+.boxes{display:grid;grid-template-columns:repeat(3,36px);justify-content:center;gap:4px;margin-top:12px}
+.boxes i{height:30px;border-radius:4px;background:linear-gradient(90deg,#0000 42%,#B45309 42% 58%,#0000 58%),var(--sun);animation:stack .5s cubic-bezier(.3,1.5,.5,1) both}
+.boxes i:nth-child(1){animation-delay:1s;order:4}.boxes i:nth-child(2){animation-delay:1.2s;order:5}.boxes i:nth-child(3){animation-delay:1.4s;order:6}.boxes i:nth-child(4){animation-delay:1.6s}.boxes i:nth-child(5){animation-delay:1.8s}.boxes i:nth-child(6){animation-delay:2s}
+@keyframes stack{from{opacity:0;transform:translateY(-50px)}to{opacity:1;transform:none}}
+.apps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+.apps span{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12px;font-weight:600;animation:popin .6s cubic-bezier(.3,1.6,.5,1) 1s both}
+.apps span:nth-child(2){animation-delay:1.3s}.apps span:nth-child(3){animation-delay:1.6s}
+.apps b{display:grid;place-items:center;width:52px;height:52px;border-radius:12px;background:var(--c);color:#fff;font:700 24px 'Space Grotesk',sans-serif}
+.more{align-self:flex-start;margin-top:10px;border:0;border-radius:20px;padding:8px 14px;background:var(--sun);color:var(--bg);font:600 12px Inter,sans-serif;box-shadow:0 4px 0 #B45309;cursor:pointer}
+.struk .more{display:block;margin:10px auto 0}
+.story{display:grid;gap:14px;max-width:65ch;margin:0 auto}.story .card{animation:fromL .8s cubic-bezier(.2,1,.3,1) both;line-height:1.7}
+.story .card:nth-child(2){animation-name:fromR;animation-delay:.3s}.story .card:nth-child(3){animation-delay:.6s;border:2px solid var(--sun)}
+.proof{display:grid;gap:8px;justify-items:start}.proof .more{margin:0}
+#pback{white-space:nowrap;flex:none}.ph h2{min-width:0;font-size:24px}
+#quick{border:2px solid var(--cyan);border-radius:30px;padding:9px 20px;background:var(--card);color:var(--fg);font:600 13px Inter,sans-serif;cursor:pointer}
+.bukti{list-style:none;margin:0;padding:0;display:grid;gap:6px;width:100%}
+.bukti li{background:var(--card);border-left:4px solid var(--sun);border-radius:10px;padding:7px 10px;font-size:12px;animation:fly .6s ease-out both}
+.bukti li:nth-child(2){animation-delay:.2s}.bukti li:nth-child(3){animation-delay:.4s}.bukti b{display:block;color:var(--sun)}
+.sum{display:grid;gap:12px;max-width:65ch;margin:0 auto}.sum ol{margin:0;padding-left:20px;display:grid;gap:8px}
+.mkd h4{margin-top:4px}
+#hp{font-weight:600;font-size:15px;user-select:all;-webkit-user-select:all}
+.seecv{border:2px solid var(--sun);border-radius:30px;padding:9px 20px;background:var(--card);color:var(--fg);font:600 13px Inter,sans-serif;cursor:pointer}
+.letter .seecv{margin-top:10px;background:var(--bg)}
+.paper{max-width:620px;margin:0 auto;background:#fff;color:#111;border-radius:6px;padding:22px 18px;font:13px/1.5 Arial,'Liberation Sans',sans-serif;box-shadow:0 14px 30px #000a;overflow-wrap:anywhere;animation:up .6s ease-out both}
+.paper h1{margin:0;font-size:24px;color:#10254a}.paper h2{font-size:13px;margin:16px 0 6px;padding-bottom:3px;border-bottom:2px solid #10254a;color:#10254a;text-transform:uppercase;letter-spacing:.05em}
+.paper p{margin:3px 0}.paper ul{margin:3px 0;padding-left:18px}.paper h3{margin:8px 0 0;font-size:13px;color:#111;display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px}.paper h3 span{font-weight:400}
+.getcv{border:0;border-radius:30px;padding:10px 20px;background:var(--sun);color:var(--bg);font:600 13px Inter,sans-serif;box-shadow:0 4px 0 #B45309;cursor:pointer}
+.letter .getcv{margin-top:10px}
+</style>
+</head><body>
+<div id="intro">
+  <i id="snake" aria-hidden="true"><svg><path id="snakeline" stroke-width="4"/><circle id="snakehead" r="7" fill="#22D3EE" stroke="none"/></svg></i><i aria-hidden="true"></i>
+  <i id="me"><img src="foto.png" alt="Foto Mustofa Zaelani"></i>
+  <i id="moto" aria-label="Moto: Hidup yang tidak dipertandingkan hanyalah kemenangan ilusi"></i>
+  <p class="muted">Assalamu’alaikum, halo!</p>
+  <h2>Selamat datang<br>di portofolio saya</h2>
+  <p class="lead">Perkenalkan, saya Mustofa Zaelani. Di sini Anda bisa mengenal latar belakang, pengalaman, dan karya saya.</p>
+  <button id="go">Mulai jelajahi →</button>
+  <button type="button" id="quick">Ringkasan HRD · 30 detik</button>
+  <button type="button" class="seecv">Lihat CV</button> <button type="button" class="getcv">⬇ Unduh CV</button>
+</div>
+<div id="ball" aria-hidden="true"></div>
+<svg id="tail" aria-hidden="true"><path stroke-width="4"/><circle r="9" fill="#FBBF24" stroke="none"/></svg>
+<svg id="vine" aria-hidden="true"><path stroke-width="4"/><circle r="7" stroke-width="4"/></svg>
+<div id="ava"><img src="ava.jpg" alt="Foto Mustofa Zaelani"></div>
+<main id="main">
+<section data-n="Beranda">
+  <button id="back" hidden>← Pembuka</button>
+  <p class="muted">Portofolio 2026</p>
+  <p id="mhs" style="margin-right:-112px">Target: Staff / Admin General Affairs. Mahasiswa Manajemen SDM dengan pengalaman gudang, procurement, dan kasir.</p>
+  <div class="photo"><img src="foto.png" alt="Mustofa Zaelani memakai jas dan dasi"></div>
+  <h3 id="nm">Mustofa Zaelani</h3>
+  <p class="muted" style="text-align:center;margin-top:-8px">Universitas Pamulang Serang</p>
+  <ul class="bukti"><li><b>Lulusan Terbaik</b> RPL 2025</li><li><b>PKL Sangat Baik</b> PT Angels Products</li><li><b>Gudang MBG</b> ±5.000 penerima manfaat</li></ul>
+</section>
+<section data-n="Tentang" hidden>
+  <h2>Tentang saya</h2>
+  <p>Mahasiswa S1 Manajemen (kelas karyawan) di Universitas Pamulang Kampus Serang, lulusan SMK Rekayasa Perangkat Lunak. Saya menargetkan posisi General Affairs dengan bekal pengalaman gudang, procurement, dan administrasi.</p>
+  <button type="button" class="opt" data-p="Alamat">Alamat<span>→</span></button>
+  <button type="button" class="opt" data-p="Minat karier">Minat karier<span>→</span></button>
+  <button type="button" class="opt" data-p="Keahlian">Keahlian<span>→</span></button>
+  <button type="button" class="opt" data-p="Pendidikan">Pendidikan<span>→</span></button>
+</section>
+<section data-n="Kerja" hidden>
+  <h2>Kerja dan magang</h2>
+  <div class="jobs">
+  <article class="struk" style="--d:.1s"><p class="rs">GRAND KRAKATAU RESTAURANT</p><img class="ged" src="g-krakatau.jpg" alt="Gedung Grand Krakatau Restaurant" tabindex="0"><h3>Kasir</h3><p class="when">Setelah lulus SMK</p><ul><li><span>Mengelola keuangan restoran</span><b>✓</b></li><li><span>Mencatat keuangan</span><b>✓</b></li><li><span>Melayani pelanggan</span><b>✓</b></li></ul><p class="thx">PENGALAMAN KERJA</p></article>
+  <article class="badge" style="--d:.1s"><header><span>Magang (PKL)</span><b>Juli 2024</b></header><h3>PT Angels Products</h3><img class="ged" src="g-angels.jpg" alt="Gerbang PT Angels Products" tabindex="0"><p class="muted">Bojonegara · pabrik gula rafinasi</p><p>Praktik Kerja Industri, 1–31 Juli 2024.</p><span class="stamp">SANGAT BAIK</span></article>
+  <article class="badge" style="--d:.3s"><header><span>Magang (PKL)</span><b>Pemerintahan</b></header><h3>Diskominfo Kota Cilegon</h3><img class="ged" src="g-kominfo.jpg" alt="Gedung Diskominfo Kota Cilegon" tabindex="0"><p class="muted">Dinas Komunikasi dan Informatika</p><p>Praktik Kerja Lapangan.</p></article>
+  <article class="badge" style="--d:.5s"><header><span>Gudang</span><b>Program MBG</b></header><h3>Pengelolaan bahan masuk</h3><p class="big" id="cnt" aria-label="5.000">5.000</p><p class="muted">±5.000 penerima manfaat: TK, SD, SMP, posyandu</p><ol class="flow"><li>Bahan masuk (kg)</li><li>Quality control</li><li>Manajemen mutu</li></ol></article>
+  </div>
+</section>
+<section data-n="Organisasi" hidden>
+  <h2>Organisasi</h2>
+  <ol class="path"><li style="--i:0"><div class="tk"><p class="tag"><span>OSIS · MPK</span><b>2022–2024</b></p><h3>Anggota OSIS, Wakil MPK, Penasehat MPK</h3><p class="muted">SMKN 1 Pulo Ampel</p></div></li><li style="--i:1"><div class="tk"><p class="tag"><span>Pramuka</span><b>2023</b></p><h3>Penegak Bantara</h3><p class="muted">Dilantik Januari 2023</p></div></li><li style="--i:2"><div class="tk"><p class="tag"><span>Kelas</span><b>Semester 1</b></p><h3>Wakil Ketua Kelas</h3><p class="muted">Mewakili 28 mahasiswa · UNPAM Serang</p></div></li></ol>
+</section>
+<section data-n="Proyek" hidden>
+  <h2>Proyek kuliah</h2>
+  <div class="folder" style="--d:.1s"><span class="tab">Kelompok 5 · Ketua</span><h3>Edukasi makanan sehat (MBG)</h3><p>Makalah Program MBG dan rencana sosialisasi untuk siswa kelas 6 SD.</p><div class="pola"><img src="k3.jpg" alt="Foto bersama siswa SD" tabindex="0"><img src="k4.jpg" alt="Diskusi kelompok kecil" tabindex="0"><img src="k5.jpg" alt="Penyampaian materi di kelas" tabindex="0"></div><p class="muted cap">Ketuk foto untuk memperbesar</p></div>
+  <div class="folder" style="--d:.5s"><span class="tab">Artikel</span><h3>SDM pengelola gudang</h3><p>Artikel tentang lima pilar SDM pengelola gudang.</p><div class="pilar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
+  <div class="pubs"><h3>Publikasi di LinkedIn</h3><p class="muted cap">8 tulisan · 2026 · tercatat di SISPEMA UNPAM</p><div class="w"><article class="koran sl"><p class="mast"><span>Tulisan 01</span><span>SDM</span></p><h4>Mahasiswa Manajemen dan tantangan menjadi SDM siap kerja</h4></article></div><div class="w"><article class="koran sr"><p class="mast"><span>Tulisan 02</span><span>Karier</span></p><h4>Ijazah saja tidak cukup: saatnya mengelola diri menjadi SDM yang siap kerja</h4></article></div><div class="w"><article class="koran sl"><p class="mast"><span>Tulisan 03</span><span>Administrasi</span></p><h4>Di balik setiap organisasi yang sehat, ada administrasi manajemen yang bekerja dalam senyap</h4></article></div><div class="w"><article class="koran sr"><p class="mast"><span>Tulisan 04</span><span>Gudang</span></p><h4>Gudang bukan sekadar tempat penyimpanan barang, melainkan pusat informasi bagi kelancaran bisnis</h4></article></div><div class="w"><article class="koran sl"><p class="mast"><span>Tulisan 05</span><span>Karier</span></p><h4>Perencanaan karier sejak kuliah: strategi mencegah pengangguran</h4></article></div><div class="w"><article class="koran sr"><p class="mast"><span>Tulisan 06</span><span>Manajemen diri</span></p><h4>Antara target kerja dan tugas kuliah: seni mengelola energi, bukan sekadar waktu</h4></article></div><div class="w"><article class="koran sl"><p class="mast"><span>Tulisan 07</span><span>Dunia kerja</span></p><h4>Ketika AI justru membuat kantor semakin sibuk</h4></article></div><div class="w"><article class="koran sr"><p class="mast"><span>Tulisan 08</span><span>Gudang</span></p><h4>FIFO &amp; FEFO, bukan sekadar sistem penyimpanan barang</h4></article></div></div>
+</section>
+<section data-n="Sertifikat" hidden>
+  <h2>Sertifikat</h2>
+  <p class="muted">Geser, lalu ketuk untuk memperbesar.</p>
+  <div class="crts" id="deck"><figure class="crt"><div class="medal" aria-hidden="true"><b>TERBAIK</b></div><div class="frame"><img src="c1.jpg" alt="Sertifikat: Lulusan Terbaik RPL" tabindex="0"></div><figcaption><strong>Lulusan Terbaik RPL</strong><br><span>SMKN 1 Puloampel · 15 Mei 2025</span></figcaption></figure><figure class="crt"><div class="medal" aria-hidden="true"><b>PKL</b></div><div class="frame"><img src="c4.jpg" alt="Sertifikat: Praktik Kerja Industri: Sangat Baik" tabindex="0"></div><figcaption><strong>Praktik Kerja Industri: Sangat Baik</strong><br><span>PT Angels Products · 1–31 Juli 2024</span></figcaption></figure><figure class="crt"><div class="medal" aria-hidden="true"><b>OSIS</b></div><div class="frame"><img src="c3.jpg" alt="Sertifikat: Penghargaan OSIS dan MPK" tabindex="0"></div><figcaption><strong>Penghargaan OSIS dan MPK</strong><br><span>SMKN 1 Puloampel · Periode 2022–2024</span></figcaption></figure><figure class="crt"><div class="medal" aria-hidden="true"><b>BANTARA</b></div><div class="frame"><img src="c2.jpg" alt="Sertifikat: Pelantikan Pramuka Penegak Bantara" tabindex="0"></div><figcaption><strong>Pelantikan Pramuka Penegak Bantara</strong><br><span>SMKN 1 Puloampel · 5–6 Januari 2023</span></figcaption></figure></div>
+  <div class="dnav"><button type="button" id="cprev" aria-label="Sertifikat sebelumnya">←</button><span id="cno">1 / 4</span><button type="button" id="cnext" aria-label="Sertifikat berikutnya">→</button></div>
+  <div class="card pts"><img src="foto.png" alt="Mustofa Zaelani"><div class="ring" id="ring" role="img" aria-label="109 poin SISPEMA"><p><b id="pnum">109</b><span>poin</span></p></div><div class="info"><h3>SISPEMA · Sangat Baik</h3><p>Publikasi <b>75</b></p><i style="--w:69%"></i><p>Rekognisi <b>34</b></p><i style="--w:31%"></i><p class="muted">UNPAM · per 27 Desember 2026</p></div></div>
+</section>
+<section data-n="Kontak" hidden>
+  <h2>Mari terhubung</h2>
+  <p class="muted">Surat terbuka untuk HRD: saya siap dihubungi.</p>
+  <div class="env"><div class="flap" aria-hidden="true"></div><div class="letter"><img src="ava.jpg" alt=""><h3>Mustofa Zaelani</h3><p class="muted">Email</p><p id="eml">mzaelani882@gmail.com</p><button type="button" id="cpy">Salin email</button> <button type="button" class="seecv">Lihat CV</button> <button type="button" class="getcv">⬇ Unduh CV</button><p class="muted" style="margin-top:12px">Nomor HP</p><p id="hp">0823-1785-3417</p></div><div class="pocket" aria-hidden="true"></div></div>
+</section>
+</main>
+<div id="page" hidden><div class="ph"><h2 id="pt"></h2><button type="button" id="pback">← Tentang</button></div><div id="pbody"></div></div>
+<template data-p="Alamat"><div class="card"><p><strong>Cibeber, Kota Cilegon</strong></p>
+    <svg viewBox="0 0 240 140" role="img" aria-label="Skema rute dari Cibeber menuju UNPAM Kampus Serang di Walantaka" style="width:100%;display:block">
+      <path d="M205 95C175 95 170 60 135 66S80 92 38 48" fill="none" stroke="#46567F" stroke-width="10" stroke-linecap="round"/>
+      <path id="route" d="M205 95C175 95 170 60 135 66S80 92 38 48" fill="none" stroke="#22D3EE" stroke-width="3" stroke-dasharray="8 6"><animate attributeName="stroke-dashoffset" from="0" to="28" dur="1s" repeatCount="indefinite"/></path>
+      <circle r="6" fill="#F2F4FA"><animateMotion keyPoints="1;0" keyTimes="0;1" calcMode="linear" dur="4s" repeatCount="indefinite" path="M205 95C175 95 170 60 135 66S80 92 38 48"/></circle>
+      <circle cx="205" cy="95" r="9" fill="#FBBF24"/><circle cx="38" cy="48" r="9" fill="#FBBF24"/>
+      <g fill="#F2F4FA" font-family="Inter,sans-serif" font-size="12" font-weight="600" text-anchor="middle"><text x="24" y="30" text-anchor="start">Cibeber, Cilegon</text><text x="192" y="121">UNPAM Serang</text></g>
+      <g fill="#AAB4D0" font-family="Inter,sans-serif" font-size="10" text-anchor="middle"><text x="192" y="135">Walantaka</text><text x="135" y="52">Kota Serang</text></g>
+    </svg>
+    <p class="muted" style="font-size:12px">Skema, bukan skala.</p>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;origin=Cibeber,+Cilegon&amp;destination=Universitas+Pamulang+Kampus+Serang&amp;travelmode=two-wheeler" target="_blank" rel="noopener" style="color:var(--sun);font-weight:600">Buka rute di Google Maps →</a></div><div class="w"><div class="card sl" style="margin-top:14px"><h4>Perjalanan ke kampus</h4><p>Perkiraan waktu tempuh dengan sepeda motor: <strong>±45–60 menit</strong>, tergantung kondisi lalu lintas.</p></div></div>
+<div class="w"><div class="card sr" style="margin-top:14px"><h4>Komitmen saya</h4><p>“Sebagai mahasiswa Manajemen SDM, saya harus konsisten dan mampu mengatur waktu. Di tengah keterbatasan waktu karena kuliah sambil bekerja, saya berkomitmen menjalankan keduanya dengan disiplin dan penuh tanggung jawab.”</p></div></div></template>
+<template data-p="Minat karier"><div class="mk"><div class="mkt"><h3>Target saya</h3><p><strong>General Affairs (utama)</strong></p><p><strong>Human Resource</strong></p><p><strong>K3 (rencana pelatihan)</strong></p></div><img src="minat.jpg" alt="Mustofa Zaelani berdiri memakai jas"></div>
+<div class="card mkd"><h4>Mengapa General Affairs</h4><p>Saya memilih Manajemen SDM karena sangat tertarik bekerja di bagian General Affairs. Bidang ini membutuhkan ketelitian administrasi, pengelolaan barang dan pengadaan, serta komunikasi yang baik dengan banyak pihak.</p>
+<h4>Bekal saya</h4><p>Saya berpengalaman di pengurusan gudang dan procurement, termasuk mengelola bahan masuk di gudang program MBG sesuai kebutuhan sekitar 5.000 penerima manfaat. Sebagai kasir, saya terbiasa mencatat keuangan dan melayani pelanggan.</p>
+<h4>Rencana pengembangan</h4><p>Saya terbuka untuk berkembang di bidang Human Resource. Saya juga berminat mengikuti pelatihan K3 bersertifikat BNSP sebagai bekal tambahan.</p></div></template>
+<template data-p="Keahlian"><div class="tabs"><button type="button" class="opt" data-k="s">Soft skill<span>→</span></button><button type="button" class="opt" data-k="h">Hard skill<span>→</span></button></div><div class="about"><div class="abt"><h4>Prestasi sekolah</h4><p class="ty">Konsisten meraih peringkat 1 di kelas sejak kelas 3 SD hingga kelas 3 SMK. Dianugerahi gelar siswa berprestasi serta predikat terbaik atas capaian nilai yang memuaskan. Capaian ini saya jaga lewat belajar teratur, tidak menunda tugas, dan membagi waktu antara pelajaran dan organisasi.</p></div><img src="foto.png" alt="Mustofa Zaelani berdiri memakai jas"></div><div class="list" data-k="s" hidden><div class="zz"><img src="k3.jpg" alt="Foto bersama siswa SD" tabindex="0"><div><h4>Public speaking</h4><p class="ty">Memimpin Kelompok 5 sebagai ketua dalam kegiatan edukasi makanan sehat (Program MBG) untuk siswa sekolah dasar.</p></div></div><div class="zz"><img src="k4.jpg" alt="Diskusi kelompok kecil di kelas" tabindex="0"><div><h4>Memandu diskusi</h4><p class="ty">Memfasilitasi diskusi kelompok kecil dan menjelaskan materi dengan bahasa yang mudah dipahami siswa sekolah dasar.</p></div></div><div class="zz"><img src="k5.jpg" alt="Penyampaian materi di depan kelas" tabindex="0"><div><h4>Presentasi di kelas</h4><p class="ty">Menyampaikan materi tentang makanan sehat di depan kelas dalam rangkaian kegiatan makan bersama.</p></div></div><div class="card" style="margin-bottom:18px"><h4>Pemecahan masalah dan berpikir kritis</h4><p class="ty">Terasah melalui kepemimpinan di OSIS serta kegiatan Pramuka selama di SMK.</p></div></div><div class="list" data-k="h" hidden><div class="card" style="margin-bottom:18px"><h4>Admin gudang dan procurement</h4><p class="ty">Mengelola administrasi bahan masuk (umumnya dalam kilogram) di gudang program MBG, disesuaikan dengan kebutuhan sekitar 5.000 penerima manfaat.</p><div class="boxes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="card" style="margin-bottom:18px"><h4>Quality control dan manajemen mutu</h4><p class="ty">Memperhatikan kualitas barang dan menjaga mutu bahan, dipelajari dari pengalaman di gudang MBG.</p><ol class="flow"><li>Barang masuk</li><li>Cek kualitas ✓</li><li>Mutu terjaga</li></ol></div><div class="card" style="margin-bottom:18px"><h4>Aplikasi yang dikuasai</h4><div class="apps"><span style="--c:#2B579A"><b>W</b>Word</span><span style="--c:#217346"><b>X</b>Excel</span><span style="--c:#B7472A"><b>P</b>PowerPoint</span></div></div><div class="zz"><img src="g-krakatau.jpg" alt="Gedung Grand Krakatau Restaurant" tabindex="0"><div><h4>Kasir</h4><p class="ty">Mengelola dan mencatat keuangan restoran serta melayani pelanggan di Grand Krakatau Restaurant.</p></div></div><div class="card" style="margin-bottom:18px"><h4>Pembukuan akuntansi</h4><p class="ty">Mampu menyusun jurnal keuangan, buku besar, dan neraca saldo.</p><ol class="flow"><li>Jurnal keuangan</li><li>Buku besar</li><li>Neraca saldo</li></ol></div><div class="card" style="margin-bottom:18px"><h4>Rekrutmen SDM</h4><p class="ty">Mampu menjalankan proses rekrutmen, berbekal pengalaman merekrut anggota OSIS di SMKN 1 Pulo Ampel.</p><div class="crew" aria-hidden="true"><i></i><i></i><i></i><i></i><b>+</b></div></div></div></template>
+<template data-p="Pendidikan"><p class="edi">Perjalanan pendidikan saya dimulai di SMK Negeri 1 Pulo Ampel pada jurusan Rekayasa Perangkat Lunak, lalu berlanjut ke Universitas Pamulang Kampus Serang pada Program Studi Manajemen dengan minat Manajemen Sumber Daya Manusia. Perpaduan keduanya membekali saya dengan kemampuan teknologi dan pengelolaan manusia.</p>
+<div class="schs"><button type="button" class="sch" data-e="smk"><img src="smk.png" alt="Logo SMK Negeri 1 Pulo Ampel"><span>SMKN 1 Pulo Ampel</span></button><button type="button" class="sch" data-e="uni"><img src="unpam.png" alt="Logo Universitas Pamulang"><span>Universitas Pamulang Kampus Serang</span></button></div><div class="card edp" data-s="smk" hidden><h4>SMK Negeri 1 Pulo Ampel · Rekayasa Perangkat Lunak</h4><p><em>Lulus 2025</em></p><p><strong>Tahun pertama.</strong> Saya dipercaya menjadi anggota OSIS serta menorehkan prestasi di bidang akademik dan public speaking.</p><p><strong>Tahun kedua.</strong> Saya aktif di Pramuka, yang mengasah kemampuan pemecahan masalah dan berpikir kritis. Bersama tim, saya meraih Juara 1 editing video kreatif pada lomba penghijauan yang diikuti 36 SMA dan SMK, diselenggarakan di PLN Jawa, Pulo Ampel.</p><p><strong>OSIS dan MPK, periode 2022–2024.</strong> Saya tercatat sebagai Anggota OSIS, Wakil MPK, dan Penasehat MPK. MPK (Majelis Permusyawaratan Kelas) SMKN 1 Pulo Ampel mewakili seluruh jurusan (7 jurusan, 37 kelas). Angkatan saya berjumlah 280 siswa.</p><p>Saya menutup masa SMK dengan lulus tepat waktu dan prestasi yang konsisten.</p></div><div class="card edp" data-s="uni" hidden><h4>Universitas Pamulang Kampus Serang · Manajemen</h4><p><em>Juni 2026 – sekarang</em></p><p>Kuliah sambil bekerja bukan hal yang mudah. Saya menjaganya dengan konsisten membagi waktu dan menyusun rencana.</p><p>Ilmu manajemen mengajarkan saya untuk memulai dari hal kecil, sejak bangun pagi, dan tidak menunda tugas maupun pekerjaan.</p><p>Di semester 1, saya dipercaya menjadi Wakil Ketua Kelas yang mewakili 28 mahasiswa.</p><p>Kampus mensyaratkan 100 poin SISPEMA sebelum ujian. Saya memenuhinya dalam satu semester, bahkan melampaui target, dengan menerapkan ilmu manajemen agar setiap kegiatan tertata.</p></div></template>
+<template id="sum"><div class="sum"><div class="card"><h4>Mustofa Zaelani</h4><p><strong>Target: Staff / Admin General Affairs</strong></p><p class="muted">Cibeber, Cilegon · S1 Manajemen UNPAM Serang (kelas karyawan)</p><p style="overflow-wrap:anywhere;user-select:all">mzaelani882@gmail.com</p><p style="user-select:all">0823-1785-3417</p></div>
+<div class="card"><h4>Profil profesional</h4><p>Saya mahasiswa Manajemen SDM dengan pengalaman di pengurusan gudang, procurement, dan kasir. Saya lulus SMK sebagai Lulusan Terbaik RPL (2025) dengan rata-rata transkrip 87,00, serta memperoleh predikat Sangat Baik saat PKL.</p><p>Pengalaman di OSIS/MPK dan sebagai wakil ketua kelas melatih saya berkoordinasi dengan banyak pihak. Saya siap membawa ketelitian dan kedisiplinan tersebut ke bidang General Affairs.</p></div>
+<div class="card"><h4>Pengalaman</h4><p>Kasir · Grand Krakatau Restaurant</p><p>Pengelolaan bahan masuk · Gudang program MBG</p><p>PKL · PT Angels Products (Juli 2024)</p><p>PKL · Diskominfo Kota Cilegon</p></div>
+<div class="card"><h4>Keahlian</h4><p>Administrasi gudang dan procurement, quality control, pembukuan, rekrutmen, Word, Excel, PowerPoint.</p></div></div></template>
+<template id="cvt"><p style="text-align:center;margin-bottom:12px"><button type="button" class="getcv">⬇ Unduh CV (PDF)</button></p><article class="paper"><h1>Mustofa Zaelani</h1><p><b>Staff / Admin General Affairs</b></p><p>Cibeber, Kota Cilegon · 0823-1785-3417 · mzaelani882@gmail.com</p>
+<h2>Profil</h2><p>Mahasiswa S1 Manajemen (kelas karyawan) dengan minat Manajemen SDM dan lulusan terbaik SMK jurusan Rekayasa Perangkat Lunak. Berpengalaman di pengurusan gudang dan procurement, kasir, serta administrasi. Teliti, disiplin membagi waktu, dan siap berkembang di bidang General Affairs.</p>
+<h2>Pengalaman</h2>
+<h3>Kasir, Grand Krakatau Restaurant<span>Setelah lulus SMK</span></h3><ul><li>Mengelola dan mencatat keuangan restoran serta melayani pelanggan.</li></ul>
+<h3>Pengelolaan bahan masuk, Gudang program MBG</h3><ul><li>Mengelola bahan masuk (umumnya satuan kg) sesuai kebutuhan sekitar 5.000 penerima manfaat: TK, SD, SMP, dan posyandu.</li><li>Menerapkan pemeriksaan kualitas dan mempelajari manajemen mutu.</li></ul>
+<h3>Praktik Kerja Industri, PT Angels Products<span>1–31 Juli 2024</span></h3><ul><li>Pabrik gula rafinasi di Bojonegara; memperoleh penilaian Sangat Baik.</li></ul>
+<h3>Praktik Kerja Lapangan, Diskominfo Kota Cilegon</h3>
+<h2>Pendidikan</h2>
+<h3>Universitas Pamulang Kampus Serang, S1 Manajemen<span>Juni 2026 – sekarang</span></h3><p>Wakil Ketua Kelas semester 1.</p>
+<h3>SMKN 1 Pulo Ampel, Rekayasa Perangkat Lunak<span>Lulus 2025</span></h3><p>Lulusan Terbaik RPL; rata-rata transkrip 87,00.</p>
+<h2>Keahlian</h2><ul><li>Administrasi gudang, procurement, quality control</li><li>Pembukuan: jurnal keuangan, buku besar, neraca saldo</li><li>Rekrutmen anggota, komunikasi, public speaking</li><li>Microsoft Word, Excel, PowerPoint</li></ul>
+<h2>Organisasi dan prestasi</h2><ul><li>Anggota OSIS, Wakil MPK, Penasehat MPK (2022–2024); Pramuka Penegak Bantara</li><li>Juara 1 editing video kreatif (tim), lomba penghijauan 36 SMA/SMK</li><li>109 poin SISPEMA (Sangat Baik), termasuk 8 tulisan publikasi</li></ul></article></template>
+<div id="zoom" hidden><img alt=""><button type="button" id="zback">← Keahlian</button></div>
+<nav aria-label="Roda bagian">
+  <div id="dial"><div id="disc"></div></div>
+</nav>
+<script>
+const secs=[...document.querySelectorAll('section')],dial=document.getElementById('dial'),disc=document.getElementById('disc'),main=document.getElementById('main');
+const max=secs.length-1;let pos=0,cur=-1,drag=null,raf=0;
+const items=secs.map((s,i)=>{const b=document.createElement('button');b.textContent=s.dataset.n;b.dataset.i=i;b.onclick=e=>{if(e.detail===0)go(i)};dial.appendChild(b);return b});
+let cntRaf=0;
+function count(){const el=document.getElementById('cnt');cancelAnimationFrame(cntRaf);if(cur!==2||matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent='5.000';return}const t0=performance.now();el.textContent='0';(function tick(n){const k=Math.min(1,Math.max(0,(n-t0-500)/1400));el.textContent=Math.round(5000*(1-Math.pow(1-k,3))).toLocaleString('id-ID');if(k<1)cntRaf=requestAnimationFrame(tick)})(t0)}
+let pio=null;
+function news(){if(pio)pio.disconnect();const c=document.querySelectorAll('.pubs .koran');c.forEach(x=>x.classList.remove('in'));if(cur!==4)return;pio=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){pio.unobserve(x.target);setTimeout(()=>x.target.firstElementChild.classList.add('in'),200)}}),{root:main});c.forEach(x=>pio.observe(x.parentNode))}
+function show(i){if(i===cur)return;cur=i;secs.forEach((s,k)=>{s.hidden=k!==i;s.classList.toggle('on',k===i)});items.forEach((b,k)=>b.classList.toggle('sel',k===i));main.scrollTop=0;drop();about();count();news();setTimeout(()=>ring(),0)}
+function about(){
+  const svg=document.getElementById('vine'),line=svg.firstElementChild,head=svg.lastElementChild,ava=document.getElementById('ava'),sec=document.querySelector('section[data-n="Tentang"]');
+  cancelAnimationFrame(+svg.dataset.raf||0);line.setAttribute('d','');svg.style.opacity=0;ava.classList.remove('show');sec.classList.remove('blank');
+  if(cur!==1){sec.querySelectorAll('details').forEach(x=>x.open=false);return}
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){ava.classList.add('show');return}
+  sec.classList.add('blank');
+  const r=ava.getBoundingClientRect(),tx=r.left+r.width/2,ty=r.top+r.height/2,H=innerHeight,t0=performance.now();
+  (function tick(now){
+    const ms=Math.max(0,now-t0),k=Math.min(1,ms/1500),g=Math.min(1,Math.max(0,(ms-1500)/450));
+    const pt=u=>{const x=tx*u,y=H+(ty-H)*u,w=45*Math.sin(u*Math.PI*6)*(1-u);return (x+w).toFixed(1)+' '+(y+w).toFixed(1)};
+    let d='M'+pt(0);for(let i=1;i<=80;i++)d+='L'+pt(k*i/80);
+    line.setAttribute('d',d);
+    const end=pt(k).split(' ');head.setAttribute('cx',end[0]);head.setAttribute('cy',end[1]);head.setAttribute('r',7+51*g);
+    svg.style.opacity=1-Math.min(1,Math.max(0,(ms-2100)/500));
+    if(g>0)ava.classList.add('show');
+    if(ms>2000)sec.classList.remove('blank');
+    if(ms<2600)svg.dataset.raf=requestAnimationFrame(tick);
+  })(t0);
+}
+function typeMhs(){
+  const el=document.getElementById('mhs'),text=el.dataset.text||(el.dataset.text=el.textContent);
+  clearTimeout(+el.dataset.timer||0);
+  if(cur!==0||matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=text;return}
+  const typed=document.createTextNode(''),rest=document.createElement('span');
+  rest.style.opacity=0;rest.textContent=text;el.setAttribute('aria-label',text);el.replaceChildren(typed,rest);
+  let i=0;
+  const next=()=>{typed.data=text.slice(0,++i);rest.textContent=text.slice(i);if(i<text.length)el.dataset.timer=setTimeout(next,40)};
+  el.dataset.timer=setTimeout(next,500);
+}
+function drop(){
+  typeMhs();
+  const svg=document.getElementById('tail'),line=svg.firstElementChild,dot=svg.lastElementChild,nm=document.getElementById('nm');
+  cancelAnimationFrame(+svg.dataset.raf||0);clearTimeout(+svg.dataset.wait||0);svg.style.opacity=0;nm.classList.remove('show');
+  if(cur!==0)return;
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){nm.classList.add('show');return}
+  svg.dataset.wait=setTimeout(()=>{
+    const r=nm.getBoundingClientRect(),tx=r.left+r.width/2,ty=Math.min(innerHeight-14,r.top+r.height/2),t0=performance.now(),pts=[];
+    svg.style.opacity=1;
+    (function tick(now){
+      const k=Math.min(1,Math.max(0,(now-t0)/1600)),x=14+(tx-14)*k+46*Math.sin(k*Math.PI*6)*(1-k),y=14+(ty-14)*k;
+      pts.push(x.toFixed(1)+' '+y.toFixed(1));if(pts.length>34)pts.shift();
+      line.setAttribute('d','M'+pts.join('L'));dot.setAttribute('cx',x);dot.setAttribute('cy',y);
+      if(k<1)svg.dataset.raf=requestAnimationFrame(tick);else{svg.style.opacity=0;nm.classList.add('show')}
+    })(t0);
+  },900);
+}
+function draw(){items.forEach((b,i)=>{const d=i-pos,a=(180-d*36)*Math.PI/180;b.style.transform=`translate(${Math.cos(a)*74}px,${Math.sin(a)*74}px)`;const hide=Math.abs(d)>2.2;b.style.visibility=hide?'hidden':'visible';b.style.opacity=Math.max(.35,1-Math.abs(d)*.3)});disc.style.setProperty('--r',(-pos*36)+'deg');show(Math.round(pos))}
+function go(t){t=Math.min(max,Math.max(0,Math.round(t)));cancelAnimationFrame(raf);if(matchMedia('(prefers-reduced-motion: reduce)').matches){pos=t;draw();return}const from=pos,start=performance.now();(function tick(now){const k=Math.min(1,Math.max(0,(now-start)/350));pos=from+(t-from)*(1-Math.pow(1-k,3));draw();if(k<1)raf=requestAnimationFrame(tick)})(start)}
+dial.addEventListener('pointerdown',e=>{cancelAnimationFrame(raf);drag={y:e.clientY,p:pos,moved:false,i:e.target.dataset.i};dial.setPointerCapture(e.pointerId)});
+dial.addEventListener('pointermove',e=>{if(!drag)return;const dy=e.clientY-drag.y;if(Math.abs(dy)>6)drag.moved=true;if(drag.moved){pos=Math.min(max,Math.max(0,drag.p-dy/48));draw()}});
+function end(){if(!drag)return;const d=drag;drag=null;go(!d.moved&&d.i!==undefined?+d.i:pos)}
+dial.addEventListener('pointerup',end);dial.addEventListener('pointercancel',end);
+let lock=0;dial.addEventListener('wheel',e=>{e.preventDefault();if(Date.now()<lock)return;lock=Date.now()+250;go(cur+Math.sign(e.deltaY))},{passive:false});
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
+const deck=document.getElementById('deck'),slidesC=[...deck.children];let ci=0,ringRaf=0;
+function tilt(){const mid=deck.scrollLeft+deck.clientWidth/2;let best=1e9;slidesC.forEach((f,i)=>{const d=(f.offsetLeft-deck.offsetLeft+f.offsetWidth/2-mid)/f.offsetWidth,p=Math.max(-1,Math.min(1,d));f.style.setProperty('--p',p);f.style.setProperty('--a',Math.abs(p));if(Math.abs(d)<best){best=Math.abs(d);ci=i}});document.getElementById('cno').textContent=(ci+1)+' / '+slidesC.length}
+function slide(d){const f=slidesC[(ci+d+slidesC.length)%slidesC.length];deck.scrollTo({left:f.offsetLeft-deck.offsetLeft-(deck.clientWidth-f.offsetWidth)/2,behavior:'smooth'})}
+deck.addEventListener('scroll',tilt,{passive:true});
+document.getElementById('cprev').onclick=()=>slide(-1);document.getElementById('cnext').onclick=()=>slide(1);
+function ring(){const r=document.getElementById('ring'),n=document.getElementById('pnum');cancelAnimationFrame(ringRaf);r.style.setProperty('--v',100);n.textContent='109';if(cur!==5)return;deck.scrollLeft=0;tilt();if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;let t0=0;const io=new IntersectionObserver(es=>{if(!es[0].isIntersecting)return;io.disconnect();t0=performance.now();(function tick(now){const k=Math.min(1,Math.max(0,(now-t0)/1500)),e=1-Math.pow(1-k,3);r.style.setProperty('--v',100*e);n.textContent=Math.round(109*e);if(k<1)ringRaf=requestAnimationFrame(tick)})(t0)},{root:main,threshold:.5});r.style.setProperty('--v',0);n.textContent='0';io.observe(r)}
+document.getElementById('cpy').onclick=e=>{const b=e.currentTarget,t=document.getElementById('eml'),sel=()=>{const r=document.createRange();r.selectNodeContents(t);getSelection().removeAllRanges();getSelection().addRange(r);b.textContent='Tekan lama untuk salin'};try{navigator.clipboard.writeText(t.textContent).then(()=>b.textContent='Tersalin ✓',sel)}catch(x){sel()}};
+secs.filter(x=>x.dataset.n==='Kontak').forEach(x=>{const b=document.createElement('button');b.type='button';b.className='tostart';b.textContent='↺ Ke pembuka';b.onclick=()=>document.getElementById('back').onclick();x.appendChild(b)});
+const STORY={"kelas": ["Peringkat 1 sejak SD", "Saya mempertahankan peringkat 1 di kelas sejak kelas 3 SD hingga kelas 3 SMK. Capaian ini saya raih dengan menjaga kebiasaan belajar secara teratur, memperhatikan pelajaran dengan sungguh-sungguh, dan menyelesaikan tugas tanpa menunda. Di SMK, tanggung jawab saya bertambah karena juga aktif di organisasi, sehingga saya harus pandai membagi waktu.", "Menurut saya, prestasi yang bertahan bertahun-tahun tidak lahir dari belajar semalam menjelang ujian. Faktor penentunya adalah konsistensi. Meraih peringkat satu sekali membutuhkan usaha, sedangkan mempertahankannya membutuhkan disiplin, evaluasi diri, dan kemauan untuk terus memperbaiki kekurangan.", "Saya lulus sebagai Lulusan Terbaik RPL dengan rata-rata transkrip 87,00 dan nilai Praktik Kerja Lapangan 95. Pelajaran terpentingnya: target besar dapat dicapai melalui kebiasaan kecil yang dijalankan terus-menerus, dan sikap itu saya bawa ke dunia kerja."], "video": ["Juara 1 editing video", "Bersama tim, saya mengikuti lomba penghijauan yang diikuti 36 SMA dan SMK dan diselenggarakan di PLN Jawa, Pulo Ampel. Kami menuangkan pesan kepedulian lingkungan ke dalam karya video kreatif, dan tim kami meraih Juara 1 editing video.", "Video yang baik tidak cukup hanya indah. Pesannya harus sampai kepada penonton. Karena itu kekuatan karya terletak pada kejelasan alur, pemilihan gambar yang mendukung pesan, dan kekompakan tim dalam menyatukan ide.", "Saya belajar bekerja dalam tim, menyelesaikan karya sesuai tenggat, dan menyampaikan gagasan secara visual. Latar belakang Rekayasa Perangkat Lunak membuat saya terbiasa belajar menggunakan teknologi."], "osis": ["Perjalanan di OSIS dan MPK", "Saya bergabung sebagai anggota OSIS, kemudian dipercaya sebagai Wakil MPK dan Penasehat MPK pada periode 2022–2024. MPK mewakili seluruh jurusan di SMKN 1 Pulo Ampel, yaitu 7 jurusan dan 37 kelas. Saya juga memiliki pengalaman merekrut anggota OSIS.", "Organisasi mengajarkan bahwa keputusan yang baik lahir dari mendengar banyak pihak. Setiap kelas memiliki kepentingan yang berbeda, sehingga diperlukan komunikasi yang terbuka dan sikap adil. Dalam merekrut anggota, saya memahami bahwa kemauan dan tanggung jawab sama pentingnya dengan kemampuan.", "Saya memperoleh Penghargaan OSIS dan MPK. Pengalaman ini menjadi dasar ketertarikan saya pada Manajemen SDM, terutama rekrutmen, pengawasan, dan pengembangan anggota."], "pramuka": ["Pramuka Penegak Bantara", "Saya aktif di Pramuka selama SMK, lalu dilantik sebagai Pramuka Penegak Bantara pada Januari 2023 setelah mengikuti proses pelantikan.", "Kegiatan ini melatih hal yang tidak cukup dipelajari dari buku: disiplin, kekompakan, dan ketenangan mengambil keputusan. Dalam satu regu, kesalahan satu orang berpengaruh pada seluruh tim, sehingga setiap anggota harus bertanggung jawab atas perannya.", "Kemampuan memecahkan masalah dan berpikir kritis saya terasah. Kebiasaan disiplin ini relevan dengan pekerjaan gudang dan K3 yang menuntut kepatuhan pada prosedur."], "wakil": ["Wakil Ketua Kelas", "Di semester 1 Universitas Pamulang Kampus Serang, saya dipercaya menjadi Wakil Ketua Kelas yang mewakili 28 mahasiswa.", "Di kelas karyawan, setiap mahasiswa memiliki kesibukan yang berbeda. Tantangannya adalah memastikan informasi sampai dengan jelas dan tepat waktu. Komunikasi yang ringkas, sikap terbuka, dan tindak lanjut yang konsisten menjadi kunci.", "Saya semakin terbiasa berkoordinasi, menampung masukan, dan bertanggung jawab atas kepentingan bersama, sekaligus menjaga keseimbangan antara kuliah dan pekerjaan."], "sispema": ["109 poin SISPEMA", "Kampus mensyaratkan 100 poin SISPEMA sebelum ujian. Saya memenuhinya dalam satu semester melalui 8 tulisan publikasi (75 poin) serta 4 rekognisi berupa kegiatan PKKMB dan seminar (34 poin).", "Saya memperlakukan target poin sebagai proyek: mengetahui jumlah yang dibutuhkan, memilih kegiatan yang sekaligus mengembangkan kemampuan, lalu mencicilnya sejak awal. Publikasi saya pilih karena melatih cara berpikir dan menulis, bukan sekadar menambah angka.", "Total saya 109 poin dengan predikat Sangat Baik, melampaui syarat. Bagi saya, ini penerapan nyata fungsi manajemen: merencanakan, mengatur, melaksanakan, dan mengevaluasi."], "tulis": ["Delapan tulisan publikasi", "Saya menulis 8 opini yang membahas kesiapan SDM, perencanaan karier, administrasi, manajemen waktu, pemanfaatan AI di kantor, serta pergudangan termasuk metode FIFO dan FEFO.", "Menulis memaksa saya memahami masalah sebelum berpendapat. Saya berangkat dari persoalan yang dekat dengan saya, misalnya membagi waktu antara kerja dan kuliah, lalu mengaitkannya dengan ilmu manajemen.", "Saya lebih terlatih menganalisis, menyusun argumen, dan menyampaikannya dengan bahasa yang mudah dipahami. Seluruh tulisan tercatat di SISPEMA UNPAM."], "mbgp": ["Edukasi makanan sehat (MBG)", "Sebagai ketua Kelompok 5, saya memimpin penyusunan makalah Program MBG dari sisi manajemen dan kewarganegaraan serta rencana sosialisasi makanan sehat untuk siswa sekolah dasar.", "Pesan gizi kepada anak perlu disampaikan dengan cara yang sederhana dan melibatkan mereka. Dari sisi manajemen, kegiatan berjalan baik jika tujuan, pembagian tugas, dan jadwal disepakati sejak awal.", "Saya berlatih memimpin tim, berbicara di depan umum, memandu diskusi, dan menghubungkan teori kuliah dengan kebutuhan masyarakat."], "gudang": ["Gudang program MBG", "Saya mengelola bahan masuk, umumnya dalam satuan kilogram, yang disesuaikan dengan kebutuhan sekitar 5.000 penerima manfaat: siswa TK, SD, SMP, dan posyandu.", "Ketelitian di gudang berdampak langsung pada penerima manfaat. Jumlah yang kurang menghambat pelayanan, sedangkan jumlah berlebih berisiko menurunkan mutu bahan. Karena itu pencatatan dan pemeriksaan kualitas harus berjalan beriringan.", "Saya belajar quality control dan manajemen mutu, serta semakin tertarik pada administrasi gudang dan K3 demi keberlanjutan usaha."], "kasir": ["Kasir Grand Krakatau", "Setelah lulus SMK, saya bekerja sebagai kasir di Grand Krakatau Restaurant dengan tugas mengelola dan mencatat keuangan restoran serta melayani pelanggan.", "Posisi kasir menuntut dua hal sekaligus: ketelitian pada angka dan keramahan kepada pelanggan. Satu kesalahan catat dapat membuat laporan tidak seimbang, sehingga setiap transaksi perlu dicek dengan cermat.", "Saya terlatih bertanggung jawab atas keuangan, tetap tenang saat melayani, dan menghargai kejujuran sebagai modal utama dalam bekerja."], "angels": ["PKL di PT Angels Products", "Saya menjalani Praktik Kerja Industri di PT Angels Products, pabrik gula rafinasi di Bojonegara, pada 1–31 Juli 2024.", "Dunia industri berbeda dengan ruang kelas. Saya harus cepat beradaptasi, mengikuti aturan perusahaan, dan menghargai waktu. Lingkungan pabrik juga memperlihatkan bahwa prosedur dan keselamatan kerja tidak bisa diabaikan.", "Saya memperoleh penilaian Sangat Baik. Pengalaman ini memberi gambaran nyata tentang budaya kerja industri."]};
+function story(k,from){const [t,a,b,c]=STORY[k],w=document.createElement('div');w.className='story';[['Cara saya meraihnya',a],['Analisis saya',b],['Hasil dan pelajaran',c]].forEach(([h,x])=>{const d=document.createElement('div');d.className='card';const e=document.createElement('h4');e.textContent=h;const p=document.createElement('p');p.textContent=x;d.append(e,p);w.appendChild(d)});document.getElementById('pt').textContent=t;document.getElementById('pback').textContent='← '+from;pbody.replaceChildren(w);page.hidden=false;page.scrollTop=0}
+function moreBtn(k,from,label){const b=document.createElement('button');b.type='button';b.className='more';b.textContent=label||'Baca ceritanya →';b.onclick=()=>story(k,from);return b}
+{const q=(x,i)=>document.querySelectorAll(x)[i||0],add=(el,k,from)=>el.appendChild(moreBtn(k,from));
+add(q('.struk'),'kasir','Kerja');add(q('.badge h3',0).parentNode,'angels','Kerja');add(q('.badge h3',2).parentNode,'gudang','Kerja');
+add(q('.tk',0),'osis','Organisasi');add(q('.tk',1),'pramuka','Organisasi');add(q('.tk',2),'wakil','Organisasi');
+add(q('.folder',0),'mbgp','Proyek');q('.pubs p.cap').after(moreBtn('tulis','Proyek','Bagaimana saya menulisnya →'));
+const box=document.createElement('div');box.className='card proof';box.innerHTML='<h3>Cerita di balik prestasi</h3><p class="muted">Proses, analisis, dan hasilnya.</p>';
+[['kelas','Peringkat 1 sejak SD →'],['video','Juara 1 editing video →'],['sispema','109 poin SISPEMA →']].forEach(([k,l])=>box.appendChild(moreBtn(k,'Sertifikat',l)));
+q('#deck').parentNode.insertBefore(box,q('.pts'))}
+document.getElementById('quick').onclick=()=>{document.getElementById('pt').textContent='Ringkasan';document.getElementById('pback').textContent='← Pembuka';pbody.replaceChildren(document.getElementById('sum').content.cloneNode(true));page.hidden=false;page.scrollTop=0};
+document.querySelectorAll('.seecv').forEach(b=>b.onclick=()=>{document.getElementById('pt').textContent='CV';document.getElementById('pback').textContent=b.closest('#intro')?'← Pembuka':'← Kontak';pbody.replaceChildren(document.getElementById('cvt').content.cloneNode(true));page.hidden=false;page.scrollTop=0});
+document.addEventListener('click',e=>{if(!e.target.closest('.getcv'))return;const a=document.createElement('a');a.href='cv.pdf';a.download='CV Mustofa Zaelani.pdf';document.body.appendChild(a);a.click();a.remove()});
+draw();
+document.getElementById('go').onclick=()=>{document.getElementById('intro').classList.add('out');cancelAnimationFrame(raf);pos=0;cur=-1;secs.forEach(s=>s.classList.remove('on'));void main.offsetWidth;draw()};
+let busy=false,sraf=0;
+let mtimer=0;
+function type(el,still){
+  const text='Moto : \u201cHidup yang tidak dipertandingkan hanyalah kemenangan ilusi\u201d';
+  if(still){el.textContent=text;return}
+  let i=0;el.classList.add('typing');
+  (function next(){
+    el.textContent=text.slice(0,++i);
+    if(i<text.length)mtimer=setTimeout(next,i===4||i===6?450:55);else el.classList.remove('typing');
+  })();
+}
+function snake(){
+  const line=document.getElementById('snakeline'),head=document.getElementById('snakehead');
+  const W=innerWidth,H=innerHeight,N=90,len=Math.min(W*.8,420),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  cancelAnimationFrame(sraf);const me=document.getElementById('me');me.classList.remove('show');const moto=document.getElementById('moto');clearTimeout(mtimer);moto.textContent='';moto.classList.remove('typing');
+  const t0=performance.now();
+  (function tick(now){
+    const ms=still?3000:Math.max(0,now-t0),a=Math.min(1,ms/1700),k=Math.min(1,Math.max(0,(ms-1700)/800)),e=k*k*(3-2*k);
+    let d='',hx=0,hy=0;
+    for(let i=0;i<=N;i++){
+      const u=i/N,sx=-len+a*(W*.85+len)+u*len,sy=H*.16+42*Math.sin(u*12-ms/90);
+      const g=u*Math.PI*2,x=sx+(W-40+110*Math.cos(g)-sx)*e,y=sy+(50+110*Math.sin(g)-sy)*e;
+      d+=(i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1);hx=x;hy=y;
+    }
+    line.setAttribute('d',d);head.setAttribute('cx',hx);head.setAttribute('cy',hy);head.style.opacity=1-e;
+    if(ms<2500)sraf=requestAnimationFrame(tick);else{me.classList.add('show');type(moto,still)}
+  })(t0);
+}
+snake();
+document.getElementById('back').onclick=async()=>{
+  const intro=document.getElementById('intro'),ball=document.getElementById('ball');
+  if(busy)return;
+  const open=()=>{intro.style.transition='none';intro.classList.remove('out')};
+  const restore=()=>{intro.style.transition=''};
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!ball.animate){open();intro.offsetWidth;restore();return}
+  busy=true;
+  const W=innerWidth,H=innerHeight,big=Math.hypot(W,H)/60*1.1;
+  const at=(x,y,s)=>`translate(${x-30}px,${y-30}px) scale(${s})`;
+  const corner=at(W-40,40,1),mid=at(W/2,H/2,1),full=at(W/2,H/2,big),small=at(W/2,H/2,1),end=at(30,H-20,2.5);
+  const move=(a,b,ms)=>{const an=ball.animate([{transform:a},{transform:b}],{duration:ms,easing:'cubic-bezier(.65,0,.35,1)',fill:'forwards'});return an.finished};
+  try{
+    ball.style.visibility='visible';
+    await move(corner,mid,550);
+    await move(mid,full,500);
+    intro.classList.remove('reveal');intro.classList.add('wait');open();
+    await move(full,small,500);
+    await move(small,end,550);
+    intro.classList.remove('wait');intro.classList.add('reveal');snake();
+  }finally{
+    ball.style.visibility='hidden';ball.getAnimations().forEach(a=>a.cancel());restore();busy=false;
+  }
+};
+const page=document.getElementById('page'),pbody=document.getElementById('pbody');
+let io=null;
+function typeIn(el,speed,done){
+  const text=el.dataset.t,typed=document.createTextNode(''),rest=document.createElement('span'),id=el.run=(el.run||0)+1;
+  if(!el.dataset.h)el.dataset.h=el.innerHTML;
+  rest.style.opacity=0;rest.textContent=text;el.style.visibility='visible';el.replaceChildren(typed,rest);
+  let i=0;(function next(){if(id!==el.run||!el.isConnected||el.closest('[hidden]'))return;typed.data=text.slice(0,++i);rest.textContent=text.slice(i);if(i<text.length)setTimeout(next,speed||28);else{el.innerHTML=el.dataset.h;if(done)done()}})();
+}
+let eduT=0;
+function edu(btn){
+  const k=btn.dataset.e,all=[...pbody.querySelectorAll('.edp')],nx=all.find(x=>x.dataset.s===k),old=all.find(x=>!x.hidden);
+  if(old===nx&&!old.classList.contains('out'))return;
+  pbody.querySelectorAll('.sch').forEach(x=>x.classList.toggle('sel',x===btn));
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const reveal=()=>{
+    all.forEach(x=>{x.hidden=x!==nx;x.classList.remove('out')});
+    if(reduce)return;
+    const ps=[...nx.querySelectorAll('p')];
+    ps.forEach(p=>{p.run=(p.run||0)+1;if(!p.dataset.h){p.dataset.h=p.innerHTML;p.dataset.t=p.textContent}p.innerHTML=p.dataset.h;p.style.visibility='hidden'});
+    (function step(i){if(ps[i])typeIn(ps[i],14,()=>step(i+1))})(0);
+  };
+  clearTimeout(eduT);
+  if(old&&old!==nx&&!reduce){old.classList.add('out');eduT=setTimeout(reveal,450)}else reveal();
+}
+pbody.onclick=e=>{
+  const sc=e.target.closest('.sch');if(sc){edu(sc);return}
+  const tab=e.target.closest('.tabs button');
+  if(tab){
+    const ab=pbody.querySelector('.about');
+    if(ab&&!matchMedia('(prefers-reduced-motion: reduce)').matches){if(!ab.classList.contains('go')){ab.classList.add('go');pbody.querySelector('.rap')?.classList.add('bye');setTimeout(()=>{ab.remove();tab.click()},620)}return}
+    if(ab)ab.remove();
+    const rp=pbody.querySelector('.rap');if(rp)rp.remove();
+    pbody.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('sel',x===tab));
+    pbody.querySelectorAll('.list').forEach(x=>x.hidden=x.dataset.k!==tab.dataset.k);
+    if(io)io.disconnect();
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    const list=pbody.querySelector('.list:not([hidden])');
+    io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){io.unobserve(x.target);typeIn(x.target)}}),{root:page,threshold:.4});
+    list.querySelectorAll('.ty').forEach(p=>{p.dataset.t=p.dataset.t||p.textContent;p.textContent=p.dataset.t;p.style.visibility='hidden';io.observe(p)});
+    return;
+  }
+  if(e.target.matches('.shots img'))e.target.classList.toggle('big');
+  if(e.target.matches('.rap img,.zz img[src^="g-"]')){const z=zoom.firstElementChild;z.src=e.target.src;z.alt=e.target.alt;zoom.hidden=false}
+};
+pbody.onkeydown=e=>{if(e.key==='Enter'&&e.target.matches('.shots img,.rap img'))pbody.onclick(e)};
+document.querySelectorAll('.opt[data-p]').forEach(o=>o.onclick=async()=>{
+  if(busy)return;busy=true;
+  const ball=document.getElementById('ball'),name=o.dataset.p;
+  const open=()=>{document.getElementById('pt').textContent=name;document.getElementById('pback').textContent='← Tentang';pbody.replaceChildren(document.querySelector(`template[data-p="${name}"]`).content.cloneNode(true));page.hidden=false;page.scrollTop=0;const so=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){so.unobserve(x.target);setTimeout(()=>x.target.firstElementChild.classList.add('in'),350)}}),{root:page});pbody.querySelectorAll('.w').forEach(c=>so.observe(c));const t=pbody.querySelector('.about .ty');if(t&&!matchMedia('(prefers-reduced-motion: reduce)').matches){t.dataset.t=t.textContent;typeIn(t)}};
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!ball.animate){open();busy=false;return}
+  const at=(x,y,k)=>`translate(${x-30}px,${y-30}px) scale(${k})`,mid=r=>[r.left+r.width/2,r.top+r.height/2];
+  const from=mid(o.getBoundingClientRect()),to=mid(document.getElementById('ava').getBoundingClientRect()),big=Math.hypot(innerWidth,innerHeight)/30*1.1;
+  const run=(k,ms)=>ball.animate(k,{duration:ms,easing:'cubic-bezier(.65,0,.35,1)',fill:'forwards'}).finished;
+  try{
+    ball.style.visibility='visible';
+    await run([{transform:at(...from,.5)},{transform:at(...to,1)}],500);
+    await run([{transform:at(...to,1)},{transform:at(...to,big)}],500);
+    open();
+    await run([{transform:at(...to,big),opacity:1},{transform:at(...to,big),opacity:0}],350);
+  }finally{ball.style.visibility='hidden';ball.getAnimations().forEach(x=>x.cancel());busy=false}
+});
+document.getElementById('pback').onclick=()=>{page.hidden=true};
+main.addEventListener('scroll',()=>{document.getElementById('ava').style.opacity=main.scrollTop>20?0:1});
+const zoom=document.getElementById('zoom');
+document.querySelectorAll('.crt img,.pola img,.ged').forEach(m=>{const f=()=>{const z=zoom.firstElementChild;z.src=m.src;z.alt=m.alt;zoom.hidden=false};m.onclick=f;m.onkeydown=e=>{if(e.key==='Enter')f()}});
+zoom.onclick=()=>{zoom.hidden=true};
+addEventListener('keydown',e=>{if(e.key==='Escape')zoom.hidden=true});
+</script>
+
+</body></html>
